@@ -1,4 +1,8 @@
+![SeneaL PoV Chest Count](https://cdn.hexium.gg/upload/3511/images/a48048460284042effa94dd6.png)
+
 # SeneaL PoV Chest Count
+
+> **Unofficial sub mod** by Valheim_Senfdeckel. It is not part of Path of Valheiman and is not made, supported or endorsed by treextr or by the authors of the other mods it works with.
 
 Small client fix for **SeneaL UI** together with **Path of Valheiman 6.0.16** (also tested with **7.0.2 beta**): the material counter in SeneaL UI's crafting and building windows now counts the chests that PoV lets you craft from.
 
