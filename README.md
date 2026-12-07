@@ -31,6 +31,7 @@ None.
 
 - Made for SeneaL UI 1.2.10 and Path of Valheiman 6.0.16 (Valheim 1.0.32). It reads internal names of both mods; after an update of either mod it may no longer be needed, or it switches itself off.
 - **Path of Valheiman 7.0.2 (beta): tested in game.** PoV 7 is not on Hexium yet, so the dependency still points to 6.0.16; if you play the beta, install PoV 7 yourself.
+- **SeneaL PoV Bridge 4.9.0** (for PoV 7) contains the same fix as its part `ChestCount`. Do not run both together: read from the code of both, the chest stock would then be counted twice. With Bridge 4.9.0, remove this mod or switch that Bridge part off.
 
 ## Credits
 
